@@ -29,7 +29,7 @@ I decide what gets built, direct the design and test it. Much of the code is wri
 ## Education and credentials
 
 - BS in Computer Science, University of North Texas, expected May 2028. GPA 3.63.
-- Coursework: algorithms, foundations of software engineering, software engineering and senior capstone.
+- Coursework: algorithms, software engineering and senior capstone.
 - [Information Technology Specialist in Java](https://www.credly.com/badges/0be3d978-90f9-4bdb-863d-eba57f510431/public_url), Certiport, May 2024.
 - CyberPatriot, a national youth cyber defense competition, 2023-24: Platinum tier, reached the semifinals.
 
