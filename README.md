@@ -2,7 +2,7 @@
 
 I am a Computer Science student at the University of North Texas. I build physics tools and game AI in Lua and Python, mostly for Garry's Mod, a sandbox game where players build their own vehicles.
 
-Contact: [zacyandell@gmail.com](mailto:zacyandell@gmail.com) or [LinkedIn](https://www.linkedin.com/in/zachary-yandell-44167928a)
+Contact: [LinkedIn](https://www.linkedin.com/in/zachary-yandell-44167928a)
 
 <a href="https://github.com/Ally-for-Hire/smarter-suspension"><img src="https://raw.githubusercontent.com/Ally-for-Hire/smarter-suspension/main/docs/images/compare.gif" alt="The same tank on soft, default and firm suspension, going over a bump, through a hard turn and into a hard stop" width="100%"></a>
 
